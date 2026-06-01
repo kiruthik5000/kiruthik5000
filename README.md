@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
 ```
 
-### Full-Stack Developer · Cloud Enthusiast · DSA Grinder
+### Full-Stack Developer · Machine Learning Enthusiast · DSA Grinder
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kiruthikvairavel)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/kiruthikvairavel)
